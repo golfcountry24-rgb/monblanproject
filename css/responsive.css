@@ -1,0 +1,176 @@
+@media only screen and (max-width: 1480px) {
+    .wrapper {
+        background-position-x: -190px;
+    }
+    .header-logo {
+        left: 130px;
+    }
+    .content {
+        background-position: 106% 95%;
+    }
+}
+@media only screen and (max-width: 1200px) {
+    .header-content {
+        left: clamp(50%, 60%, 60%);
+    }
+    .content {
+        background-image: none;
+    }
+}
+
+
+
+
+
+@media only screen and (min-width: 992px) {
+	
+}
+
+@media only screen and (max-width: 991px) {
+	.header-logo {
+        left: 0;
+        position: relative;
+    }
+    .header-logo img {
+        width: 70px;
+        height: auto;
+    }
+    .header-content {
+        position: relative;
+        left: inherit;
+        transform: none;
+        margin-top: 15px;
+    }
+    header .container {
+        height: auto;
+        padding: 10px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .wrapper {
+        background-position-x: 0px;
+        background-size: 1000px 90px;
+    }
+    .hc-second {
+        margin-top: 10px;
+    }
+    .hc-date {
+        margin-top: 12px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+    .input-container {
+        gap: 10px;
+    }
+    .hc-first span:nth-child(1) {
+        font-size: 22px;
+    }
+    header {
+        left: -0;
+        right: 0;
+        width: calc(100%);
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12); 
+    }
+    .catalog {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .list-table tbody tr td {
+        padding: 0 10px;
+        font-size: 12px;
+    }
+    .list-table .f-16 {
+        font-size: 14px;
+    }
+    .table-likes {
+        gap: 10px;
+    }
+    .table-likes span {
+        gap: 2px;
+    }
+
+}
+
+@media only screen and (max-width: 768px) {
+	.catalog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media only screen and (max-width: 480px) {
+	.list-table {
+        display: block;
+    }
+    .list-table tbody {
+        display: block;
+    }
+    .list-table tbody tr {
+        display: block;
+        position: relative;
+        margin-bottom: 10px;
+    }
+    .list-table tbody tr td {
+        display: flex;
+        align-items: center;
+        padding: 0;
+    }
+    .list-table tbody tr td:nth-child(1) {
+
+    }
+    .list-table tbody tr td:nth-child(2) {
+        position: absolute;
+        left: 100px;
+        top: 10px;
+    }
+    .list-table .f-16 {
+        margin-bottom: 0;
+        margin-right: 15px;
+    }
+    .list-table tbody tr td:nth-child(3) {
+        position: absolute;
+        left: 100px;
+        top: 35px;
+    }
+    .list-table tbody tr td:nth-child(4) {
+        position: absolute;
+        left: 100px;
+        top: 60px;
+    }
+    .list-table tbody tr td:last-child span + span {
+        line-height: inherit;
+    }
+    .id-pad {
+        padding: 6px 5px;
+        font-size: 12px;
+    }
+    .itemDiv .f-16 {
+        font-size: 14px;
+    }
+    .id-bottom {
+        margin-top: 10px;
+    }
+    .id-bottom span + span {
+        font-size: 11px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
